@@ -5,7 +5,7 @@
   I work on tools for reading research papers and on exam generation for teachers in Tanzania.
 </p>
 
-<p align="center"><a href="https://bhargav-joshi.is-a.dev/">portfolio</a> · <a href="https://www.linkedin.com/in/bhargavvjoshii/">linkedin</a></p>
+<p align="center"><a target="_blank" rel="noopener noreferrer" href="https://bhargav-joshi.is-a.dev/">portfolio</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/bhargavvjoshii/">linkedin</a></p>
 
 ---
 
