@@ -25,11 +25,3 @@
 - [Skill Scout](https://github.com/Bhargavvvvvv/skill-scout) finds and compares open-source skills for a task, then installs one for Claude Code or Codex.
 
 ---
-
-<p align="center">
-  <img width="680" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bhargavvvvvv&amp;theme=github_dark" alt="My GitHub contribution history">
-</p>
-<p align="center">
-  <img width="335" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bhargavvvvvv&amp;theme=github_dark" alt="Most-used languages by repository">
-  <img width="335" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Bhargavvvvvv&amp;theme=github_dark" alt="Most-used languages by commit">
-</p>
