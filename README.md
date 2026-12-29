@@ -8,7 +8,7 @@
 
 <p align="center">
   <i>i can code through Taylor Swift’s entire discography.<br>
-  i wish i could say it’s never been the same bug.</i>
+  i think i’ve seen this bug before, and i didn’t like the ending.</i>
 </p>
 
 ---
@@ -47,4 +47,8 @@
   <a href="https://bhargav-joshi.is-a.dev/Bhargav-Joshi.pdf">resume</a> ·
   <a href="https://www.linkedin.com/in/bhargavvjoshii/">linkedin</a> ·
   <a href="mailto:bhargavjoshie@gmail.com">email</a>
+</p>
+
+<p align="center">
+  <i>say you’ll remember me, standing in your stack trace.</i>
 </p>
