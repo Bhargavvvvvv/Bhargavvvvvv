@@ -1,27 +1,50 @@
-<h1 align="center"><code>hi, i'm bhargav</code></h1>
+<h1 align="center">this is me compiling</h1>
+<p align="center"><i>(bhargav’s version)</i></p>
 
 <p align="center">
-  I’m an AI engineer studying data science at KTH in Stockholm.<br>
-  I work on tools for reading research papers and on exam generation for teachers in Tanzania.
+  AI engineer · MSc Data Science at KTH · Stockholm, Sweden<br>
+  previously at Infosys & Merkle
 </p>
 
-<p align="center"><a target="_blank" rel="noopener noreferrer" href="https://bhargav-joshi.is-a.dev/">portfolio</a> · <a target="_blank" rel="noopener noreferrer" href="https://bhargav-portfolio.pages.dev/">photo &amp; video</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/bhargavvjoshii/">linkedin</a></p>
+<p align="center">
+  <i>i can code through Taylor Swift’s entire discography.<br>
+  i wish i could say it’s never been the same bug.</i>
+</p>
 
 ---
 
-### projects I’ve built
+### the eras
 
-- [Syncognito](https://github.com/Bhargavvvvvv/syncognito) lines up camera and mic recordings by sound, entirely in your browser. [Try the four-track demo](https://trysyncognito.pages.dev/).
-- [Yapmaxxing](https://github.com/Bhargavvvvvv/yapmaxxing) teaches 2,000 English words through short conversations between Shakespeare and Queen Elizabeth I. [Swipe through the cards](https://yapmaxxing.pages.dev/).
-- [Afterglow](https://github.com/Bhargavvvvvv/afterglow) lets you write a letter that appears when the reader points their phone toward the sun or moon. [Write a letter](https://dearafterglow.pages.dev/).
-- [Pre-AI](https://github.com/Bhargavvvvvv/Pre-AI) is my museum of the internet before ChatGPT. [Visit the museum](https://humansdidthis.pages.dev/) and nominate a post for the Hall of Fame.
-- [The Tortured Playlists Department](https://github.com/Bhargavvvvvv/personal-music) is a browser-based FLAC player I built for my music library.
+| | era | liner notes |
+| :---: | :--- | :--- |
+| 01 | **the debut era** | studied IT at the university of mumbai. published my [first paper](https://www.ijcrt.org/papers/IJCRT2106763.pdf). |
+| 02 | **the corporate era** | built banking and healthcare systems at Infosys and automated analytics at Merkle. |
+| 03 | **the northern lights era** | moved from India to Stockholm for my master’s at KTH. |
+| 04 | **the mastermind era** | building AI for water negotiations at SIWI and education in Tanzania with KTH AI Society. |
+| 05 | **the collaboration era** | fixing bugs in other people's codebases. [merged contributions ↗](https://github.com/search?q=is%3Apr+is%3Amerged+author%3ABhargavvvvvv+-user%3ABhargavvvvvv&type=pullrequests) |
+| 06 | **the midnights era** | questionable sleep schedules, good projects. |
 
-### tools for studying and development
+### the tracklist
 
-- [Dopamigo](https://github.com/Bhargavvvvvv/Dopamigo) brings back your notes, links, and next step when you return to an assignment after a break.
-- [PaperPal](https://github.com/Bhargavvvvvv/PaperPal) lets you ask questions about a research paper on your laptop. It includes a dyslexia focus mode for reading.
-- [Support Pack](https://github.com/Bhargavvvvvv/support-pack) turns a browser network capture and console log into a support ticket, with sensitive data redacted locally.
-- [Skill Scout](https://github.com/Bhargavvvvvv/skill-scout) finds and compares open-source skills for a task, then installs one for Claude Code or Codex.
+[Syncognito](https://trysyncognito.pages.dev/) ·
+[Yapmaxxing](https://yapmaxxing.pages.dev/) ·
+[Afterglow](https://dearafterglow.pages.dev/) ·
+[Pre-AI](https://humansdidthis.pages.dev/) ·
+[Dopamigo](https://github.com/Bhargavvvvvv/Dopamigo) ·
+[PaperPal](https://github.com/Bhargavvvvvv/PaperPal) ·
+[Support Pack](https://github.com/Bhargavvvvvv/support-pack) ·
+[Skill Scout](https://github.com/Bhargavvvvvv/skill-scout) ·
+[The Tortured Playlists Department](https://github.com/Bhargavvvvvv/personal-music)
 
 ---
+
+<p align="center">
+  <i>the next era is currently compiling.</i>
+</p>
+
+<p align="center">
+  <a href="https://bhargav-joshi.is-a.dev/">portfolio</a> ·
+  <a href="https://bhargav-joshi.is-a.dev/Bhargav-Joshi.pdf">resume</a> ·
+  <a href="https://www.linkedin.com/in/bhargavvjoshii/">linkedin</a> ·
+  <a href="mailto:bhargavjoshie@gmail.com">email</a>
+</p>
